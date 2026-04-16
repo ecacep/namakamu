@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Digital Mobile Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+
+  <section class="opening-screen" id="openingScreen">
+    <div class="opening-card">
+      <span class="overline">Undangan Digital</span>
+      <h1>Devi &amp; Erik</h1>
+      <p>Konsep mobile-first, modern, halus, dan elegan untuk pengalaman undangan yang terasa premium di layar HP.</p>
+      <button class="btn btn-primary" id="openInvitation">Buka Undangan</button>
+      <p class="guest-line">Kepada Yth. <span id="guestName">Tamu Undangan</span></p>
+    </div>
+  </section>
+
+  <audio id="bgMusic" loop>
+    <source src="kamu.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="app hidden" id="mainContent">
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline poster="poster.jpg">
+          <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-fallback"></div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <header class="topbar">
+        <div class="brand">D&E</div>
+        <button class="icon-btn" id="musicToggle" aria-label="Toggle music">♫</button>
+      </header>
+
+      <div class="hero-content">
+        <span class="badge">The Wedding Of</span>
+        <h1>Devi <span>&amp;</span> Erik</h1>
+        <p class="hero-date">Senin, 15 April 2025</p>
+        <p class="hero-copy">Dengan penuh sukacita kami mengundang Anda untuk hadir di hari bahagia kami.</p>
+
+        <div class="hero-actions">
+          <a href="#event" class="btn btn-primary">Lihat Acara</a>
+          <a href="#rsvp" class="btn btn-secondary">Konfirmasi</a>
+        </div>
+
+        <div class="countdown-card">
+          <div class="count-item"><strong id="days">00</strong><span>Hari</span></div>
+          <div class="count-item"><strong id="hours">00</strong><span>Jam</span></div>
+          <div class="count-item"><strong id="minutes">00</strong><span>Menit</span></div>
+          <div class="count-item"><strong id="seconds">00</strong><span>Detik</span></div>
+        </div>
+      </div>
+
+      <a href="#couple" class="scroll-indicator" aria-label="Scroll ke bawah">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section couple reveal" id="couple">
+      <div class="section-head">
+        <span class="overline">Mempelai</span>
+        <h2>Pasangan Bahagia</h2>
+      </div>
+
+      <div class="couple-card">
+        <div class="couple-photo">
+          <img src="poster.jpg" alt="Foto mempelai" />
+        </div>
+        <div class="couple-info">
+          <div class="person">
+            <h3>Devi Safitri</h3>
+            <p>Putri Bungsu dari Bapak Soleh dan Ibu Suyanti</p>
+          </div>
+          <div class="divider-heart">♥</div>
+          <div class="person">
+            <h3>Erik Hidayatullah</h3>
+            <p>Putra Kedua dari Bapak Uding dan Ibu Asmari</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story reveal" id="story">
+      <div class="section-head">
+        <span class="overline">Cerita Kami</span>
+        <h2>Perjalanan Menuju Hari Bahagia</h2>
+      </div>
+
+      <div class="story-list">
+        <article class="story-card">
+          <span>Awal</span>
+          <h3>Pertemuan</h3>
+          <p>Kisah kami dimulai dari pertemuan sederhana yang tumbuh menjadi hubungan penuh makna.</p>
+        </article>
+        <article class="story-card">
+          <span>Komitmen</span>
+          <h3>Lamaran</h3>
+          <p>Dengan restu keluarga, kami memutuskan melangkah ke jenjang yang lebih serius.</p>
+        </article>
+        <article class="story-card">
+          <span>Puncak</span>
+          <h3>Pernikahan</h3>
+          <p>Kami mengundang Anda untuk menjadi bagian dari momen sakral dan berkesan ini.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section event reveal" id="event">
+      <div class="section-head">
+        <span class="overline">Detail Acara</span>
+        <h2>Save The Date</h2>
+      </div>
+
+      <div class="event-stack">
+        <article class="event-card">
+          <small>Akad Nikah</small>
+          <h3>15 April 2025</h3>
+          <p>Pukul 13.00 - Selesai</p>
+          <p>Masjid Jami Al-Nur, Bangras</p>
+        </article>
+        <article class="event-card">
+          <small>Resepsi</small>
+          <h3>15 April 2025</h3>
+          <p>Pukul 15.00 - Selesai</p>
+          <p>Jln. Diponegoro Lingg., Bangras</p>
+        </article>
+      </div>
+
+      <div class="action-grid">
+        <a href="#" class="btn btn-primary">Buka Maps</a>
+        <a href="#" class="btn btn-secondary">Simpan Kalender</a>
+      </div>
+    </section>
+
+    <section class="section gallery reveal" id="gallery">
+      <div class="section-head">
+        <span class="overline">Galeri</span>
+        <h2>Momen Pilihan</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="poster.jpg" alt="Galeri 1" class="gallery-item" />
+        <img src="poster.jpg" alt="Galeri 2" class="gallery-item" />
+        <img src="poster.jpg" alt="Galeri 3" class="gallery-item" />
+      </div>
+    </section>
+
+    <section class="section rsvp reveal" id="rsvp">
+      <div class="section-head">
+        <span class="overline">RSVP</span>
+        <h2>Konfirmasi Kehadiran</h2>
+      </div>
+
+      <div class="form-card">
+        <form id="rsvpForm">
+          <label>
+            <span>Nama</span>
+            <input type="text" id="name" placeholder="Nama Anda" required />
+          </label>
+          <label>
+            <span>Status Kehadiran</span>
+            <select id="attendance" required>
+              <option value="">Pilih status</option>
+              <option value="Hadir">Hadir</option>
+              <option value="Masih Diusahakan">Masih Diusahakan</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </label>
+          <label>
+            <span>Ucapan & Doa</span>
+            <textarea id="message" rows="4" placeholder="Tulis doa terbaik Anda..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Kirim RSVP</button>
+        </form>
+        <div id="rsvpResult" class="rsvp-result"></div>
+      </div>
+    </section>
+
+    <section class="section gift reveal" id="gift">
+      <div class="gift-card">
+        <span class="overline">Hadiah Digital</span>
+        <h2>Kirim Tanda Kasih</h2>
+        <p>BCA • 1234567890 • a.n. Devi Safitri</p>
+        <button class="btn btn-secondary" id="copyRek">Salin Nomor Rekening</button>
+        <small id="copyInfo"></small>
+      </div>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Navigasi utama">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#couple" class="nav-link">Mempelai</a>
+      <a href="#event" class="nav-link">Acara</a>
+      <a href="#gallery" class="nav-link">Galeri</a>
+      <a href="#rsvp" class="nav-link">RSVP</a>
+    </nav>
+
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="closeLightbox" aria-label="Tutup">×</button>
+      <img id="lightboxImage" src="" alt="Preview Galeri" />
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
